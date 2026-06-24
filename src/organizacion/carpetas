@@ -1,0 +1,35 @@
+e-commerce/
+  services/
+    firestore/
+    mocks/
+    placeholder/
+    firebase.js      → Configuración e inicialización de Firebase
+    index.js         → Exporta todos los servicios
+  src/
+    assets/
+      components/    → Componentes reutilizables
+        auth.jsx
+        Card.jsx
+        CartView.jsx
+        CartWidget.jsx
+        Checkout.jsx
+        Counter.jsx
+        FetchContainer.jsx
+        FetchList.jsx
+        formulario.jsx
+        Nav.jsx
+      pages/         → Vistas principales
+        AboutMe.jsx
+        Home.jsx
+        Products.jsx
+        User.jsx
+        UserDetail.jsx
+        Users.jsx
+    context/         → Contextos globales
+      AuthContext.jsx
+      AuthProvider.jsx
+      CartContext.jsx
+    hocs/            → Higher Order Components
+      auth.jsx
+    hooks/           → Custom Hooks
+      useProducts.jsx

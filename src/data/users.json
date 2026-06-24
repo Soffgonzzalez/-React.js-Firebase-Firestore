@@ -1,0 +1,24 @@
+{
+  "datos": [
+    { "id": 1, "nombre": "Lucas", "edad": 28, "ciudad": "Buenos Aires", "activo": true },
+    { "id": 2, "nombre": "Sofía", "edad": 34, "ciudad": "Córdoba", "activo": false },
+    { "id": 3, "nombre": "Mateo", "edad": 22, "ciudad": "Rosario", "activo": true },
+    { "id": 4, "nombre": "Valentina", "edad": 30, "ciudad": "Mendoza", "activo": true },
+    { "id": 5, "nombre": "Tomás", "edad": 41, "ciudad": "La Plata", "activo": false },
+    { "id": 6, "nombre": "Camila", "edad": 27, "ciudad": "Salta", "activo": true },
+    { "id": 7, "nombre": "Benjamín", "edad": 36, "ciudad": "Neuquén", "activo": true },
+    { "id": 8, "nombre": "Martina", "edad": 19, "ciudad": "Tucumán", "activo": false },
+    { "id": 9, "nombre": "Joaquín", "edad": 45, "ciudad": "Mar del Plata", "activo": true },
+    { "id": 10, "nombre": "Emma", "edad": 31, "ciudad": "Santa Fe", "activo": true },
+    { "id": 11, "nombre": "Agustín", "edad": 26, "ciudad": "San Juan", "activo": false },
+    { "id": 12, "nombre": "Renata", "edad": 38, "ciudad": "Resistencia", "activo": true },
+    { "id": 13, "nombre": "Thiago", "edad": 24, "ciudad": "Posadas", "activo": true },
+    { "id": 14, "nombre": "Julieta", "edad": 29, "ciudad": "Bahía Blanca", "activo": false },
+    { "id": 15, "nombre": "Franco", "edad": 33, "ciudad": "Río Cuarto", "activo": true },
+    { "id": 16, "nombre": "Mía", "edad": 21, "ciudad": "San Luis", "activo": true },
+    { "id": 17, "nombre": "Santiago", "edad": 40, "ciudad": "Trelew", "activo": false },
+    { "id": 18, "nombre": "Olivia", "edad": 23, "ciudad": "Ushuaia", "activo": true },
+    { "id": 19, "nombre": "Bruno", "edad": 37, "ciudad": "Formosa", "activo": true },
+    { "id": 20, "nombre": "Alma", "edad": 32, "ciudad": "Catamarca", "activo": false }
+  ]
+}
